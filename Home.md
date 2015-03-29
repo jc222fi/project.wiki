@@ -1,4 +1,3 @@
-# Home
 * Projektvision
 
 ## Iterationsplaner (Sprint Backlogs)
