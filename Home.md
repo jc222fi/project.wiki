@@ -1,1 +1,6 @@
-# Welcome to the jc222fi-project wiki!
+# Home
+# Iterationsplaner (Sprint Backlogs)
+* Iteration 0
+# Tidsrapporter
+# Testning
+# Applikationen
