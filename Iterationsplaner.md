@@ -81,7 +81,7 @@ Tid totalt i projektet
 <td>
 </td>
 <td>
-0
+18
 </td>
 </tr>
 </tbody>
