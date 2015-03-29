@@ -1,9 +1,9 @@
 # Home
 * Projektvision
 
-## # Iterationsplaner (Sprint Backlogs)
+## Iterationsplaner (Sprint Backlogs)
 * Iteration 0
 
-## # Tidsrapporter
-## # Testning
-## # Applikationen
+## Tidsrapporter
+## Testning
+## Applikationen
