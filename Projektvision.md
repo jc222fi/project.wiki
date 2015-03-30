@@ -23,5 +23,8 @@ Medelålders föräldrar med barn som passerat småbarnsåldern.
 **Fördelar:** Populärt, nyskapande på sin tid, enkel spelidé  
 **Nackdelar:** Specifik konsol, separate pistol, dålig grafik
 
+### Marknad
+I dagens läge sitter nästan alla med en smartphone,
+
 ### Utvecklas av
 Johanna Larsson Cornejo, student på programmet "Webbprogrammerare"
