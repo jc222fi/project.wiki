@@ -83,13 +83,13 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 </td>
 <td></td>
 <td>10</td>
-<td></td>
+<td>1</td>
 </tr>
 <tr>
 <td></td>
 <td>Summa</td>
 <td>18</td>
-<td>2</td>
+<td>3</td>
 </tr>
 <tr>
 <td></td>
