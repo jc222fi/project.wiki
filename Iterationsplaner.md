@@ -17,13 +17,13 @@ Syftet med denna iteration är att sätta mig in i de verktyg jag valt för utve
 <tbody>
 <tr>
 <td>Färdigställa projektvision</td>
-<td>Påbörjad</td>
+<td></td>
 <td>3</td>
 <td></td>
 </tr>
 <tr>
 <td>Påbörja kravspecifikation</td>
-<td>Ej påbörjad</td>
+<td></td>
 <td>5</td>
 <td></td>
 </tr>
@@ -32,7 +32,7 @@ Syftet med denna iteration är att sätta mig in i de verktyg jag valt för utve
 Läsa på om valda tekniker för utvecklingen, hur implementeras ljudfiler? 
 Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 </td>
-<td>Påbörjad</td>
+<td></td>
 <td>10</td>
 <td></td>
 </tr>
@@ -66,13 +66,13 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 <tbody>
 <tr>
 <td>Färdigställa projektvision</td>
-<td></td>
+<td>Påbörjad</td>
 <td>3</td>
 <td>2</td>
 </tr>
 <tr>
 <td>Påbörja kravspecifikation</td>
-<td></td>
+<td>Ej påbörjad</td>
 <td>5</td>
 <td></td>
 </tr>
@@ -81,15 +81,15 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 Läsa på om valda tekniker för utvecklingen, hur implementeras ljudfiler? 
 Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 </td>
-<td></td>
+<td>Påbörjad</td>
 <td>10</td>
-<td>1</td>
+<td>3</td>
 </tr>
 <tr>
 <td></td>
 <td>Summa</td>
 <td>18</td>
-<td>3</td>
+<td>5</td>
 </tr>
 <tr>
 <td></td>
