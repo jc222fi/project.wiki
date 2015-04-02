@@ -29,7 +29,7 @@ I dagens läge sitter nästan alla med en smartphone, och oavsett vilken smartph
 Både Duck Hunt och Space Invaders är klassiska spel, GooseChase tar det bästa från båda världar och gör en än mer tilltalande spelprodukt med bättre tillgänglighet. Fokus ligger även på enkelhet så att vem som helst kan spela spelet även utan förkunskaper eller brinnande spelintresse.
 
 ### Baskrav
-Flygande fåglar  
+Röra på siktet/geväret   
 Skjuta på kommando  
 Game over  
 
