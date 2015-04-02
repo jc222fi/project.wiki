@@ -28,10 +28,8 @@ I dagens läge sitter nästan alla med en smartphone, och oavsett vilken smartph
 
 Både Duck Hunt och Space Invaders är klassiska spel, GooseChase tar det bästa från båda världar och gör en än mer tilltalande spelprodukt med bättre tillgänglighet. Fokus ligger även på enkelhet så att vem som helst kan spela spelet även utan förkunskaper eller brinnande spelintresse.
 
-### Baskrav
-Röra på siktet/geväret   
-Skjuta på kommando  
-Game over  
+### Baskrav/Egenskaper/Unique selling points
+Enkelt för vem som helst att använda, man behöver inte gå igenom en tutorial för att lära sig spelkontroller eller för att förstå vad spelet går ut på. Det är ett perfekt tidsfördriv som inte kräver något större engagemang från spelaren, det är bara att starta upp spelet och börja. Det finns inga tidsberoende element i spelet där man måste komma tillbaka och göra färdigt något, till skillnad från många andra spel på marknaden som bygger på att man får fler liv efter en viss tid, eller att man planterar något som man måste skörda efter en viss tid.
 
 ### Utvecklas av
 Johanna Larsson Cornejo, student på programmet "Webbprogrammerare"
