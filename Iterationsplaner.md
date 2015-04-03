@@ -89,7 +89,7 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 <td></td>
 <td>Summa</td>
 <td>18</td>
-<td>6</td>
+<td>7</td>
 </tr>
 <tr>
 <td></td>
