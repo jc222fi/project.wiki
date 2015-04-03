@@ -83,7 +83,7 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 </td>
 <td>Påbörjad</td>
 <td>10</td>
-<td>3</td>
+<td>4</td>
 </tr>
 <tr>
 <td></td>
