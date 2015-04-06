@@ -29,7 +29,7 @@
 <td>Fiende</td>
 <td>Fåglarna/fienderna som användaren ska skjuta ner och få poäng för</td>
 <td></td>
-<td>Ej påbörjad<td>
+<td>Ej påbörjad</td>
 <td>Ej testad</td></tr>
 <tr><td>Hög</td>
 <td>S1</td>
