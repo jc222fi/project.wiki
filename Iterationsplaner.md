@@ -2,6 +2,29 @@
 
 ## Iteration 0
 
+### Tidsrapport iteration -1
+<table>
+<thead>
+<tr><th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>Se kursintroduktion</td>
+<td>Färdig</td>
+<td></td>
+<td>1</td></tr>
+<tr><td>Se föreläsning med Tobias Ohlsson</td>
+<td>Färdig</td>
+<td></td>
+<td>1.5</td></tr>
+<tr><td>Brainstormin och allmänt kreativt tänkande angående vad jag vill göra för projekt</td>
+<td>Färdig</td>
+<td></td>
+<td>15</td></tr>
+</tbody>
+</table>
 ### Mål
 Syftet med denna iteration är att sätta mig in i de verktyg jag valt för utvecklingen av mitt projekt. Då jag valt att jobba med något som jag inte kan sedan tidigare kommer jag koncentrera mig på att lära känna utvecklingsmiljön och även specificera mina grundläggande krav för applikationen. Jag kommer även att färdigställa min projektvision och påbörja min kravspecifikation.
  
