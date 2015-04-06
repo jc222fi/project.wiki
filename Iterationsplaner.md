@@ -89,15 +89,15 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 </tr>
 <tr>
 <td>Planering av iteration 1</td>
-<td>Påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td>
+<td>2</td>
 </tr>
 <tr>
 <td></td>
 <td>Summa</td>
 <td>19</td>
-<td>15</td>
+<td>16</td>
 </tr>
 <tr>
 <td></td>
@@ -109,7 +109,7 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 <td></td>
 <td>Tid totalt i projektet</td>
 <td></td>
-<td>15</td>
+<td>16</td>
 </tr>
 </tbody>
 </table>  
