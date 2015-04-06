@@ -86,6 +86,12 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 <td>7</td>
 </tr>
 <tr>
+<td>Planering av iteration 1</td>
+<td>Påbörjad</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
 <td></td>
 <td>Summa</td>
 <td>18</td>
