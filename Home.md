@@ -1,4 +1,5 @@
 * [Projektvision](https://github.com/1dv430/jc222fi-project/wiki/Projektvision)
+* [Kravspecifikation](https://github.com/1dv430/jc222fi-project/wiki/Kravspecifikation)
 
 ## Iterationsplaner (Sprint Backlogs)
 * [Iteration 0](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner)
