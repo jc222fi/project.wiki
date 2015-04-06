@@ -19,10 +19,14 @@
 <td>Färdig</td>
 <td></td>
 <td>1.5</td></tr>
-<tr><td>Brainstormin och allmänt kreativt tänkande angående vad jag vill göra för projekt</td>
+<tr><td>Brainstorming och allmänt kreativt tänkande angående vad jag vill göra för projekt</td>
 <td>Färdig</td>
 <td></td>
-<td>15</td></tr>
+<td>14.5</td></tr>
+<tr><td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>17</td></tr>
 </tbody>
 </table>
 ### Mål
@@ -66,10 +70,16 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 <td></td>
 </tr>
 <tr>
+<tr>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>17</td>
+</tr>
 <td></td>
 <td>Tid totalt i projektet</td>
 <td></td>
-<td>0</td>
+<td>17</td>
 </tr>
 </tbody>
 </table>
@@ -126,13 +136,13 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>0</td>
+<td>17</td>
 </tr>
 <tr>
 <td></td>
 <td>Tid totalt i projektet</td>
 <td></td>
-<td>16</td>
+<td>33</td>
 </tr>
 </tbody>
 </table>  
@@ -198,7 +208,7 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>16</td></tr>
+<td>33</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
