@@ -51,7 +51,9 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 </tbody>
 </table>
 
-## Iterationsplan 1
+## Iteration 1
+### Analys iteration 0  
+Första iterationen ägnades bland annat åt att färdigställa min projektvision som jag känner mig förhållandevis nöjd med. Jag hade särskilt problem med baskraven, men jag kom till slut fram till att jag ville fokusera den delen på vad jag kan göra annorlunda jämfört med tidigare/liknande spel som finns på marknaden. Som följd av det beslutet satt jag istället fast med kravspecifikationen, blev åtskilliga pappersark med kladd innan jag tyckte jag fått till en någorlunda lagom nivå att börja på vad gäller krav och beståndsdelar. Jag tyckte det svåraste var att få till relevanta krav som även är testbara. Utöver detta har jag till stor del surfat runt på unity3d.com och sett på diverse tutorials angående programmets uppbyggnad och de olika beståndsdelarna man har att göra med när man utvecklar ett spel.
 
 ### Tidsrapport
 <table>
@@ -94,14 +96,14 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 <tr>
 <td></td>
 <td>Summa</td>
-<td>18</td>
+<td>19</td>
 <td>15</td>
 </tr>
 <tr>
 <td></td>
 <td>Tid totalt i projektet</td>
 <td></td>
-<td>18</td>
+<td>19</td>
 </tr>
 </tbody>
 </table>
