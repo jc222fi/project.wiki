@@ -46,7 +46,7 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 <td></td>
 <td>Tid totalt i projektet</td>
 <td></td>
-<td>18</td>
+<td>0</td>
 </tr>
 </tbody>
 </table>
@@ -101,10 +101,85 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 </tr>
 <tr>
 <td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>0</td>
+</tr>
+<tr>
+<td></td>
 <td>Tid totalt i projektet</td>
 <td></td>
-<td>19</td>
+<td>15</td>
 </tr>
 </tbody>
-</table>
+</table>  
 
+### Mål
+Denna iteration är det dags att påbörja själva spelet, jag kommer inledningsvis att jobba med tillfällig bakgrund och spelare där jag enbart avgränsar ytan och har en rektangel som "platshållare" för spelaren/vapnet. Den funktionalitet jag kommer koncentrera mig på inledningsvis är spelaren och dess fysiska regler och begränsningar.
+
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>G1</td>
+<td>Skapa avgränsningen för spelplanen med tillfällig bakgrund</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>P1</td>
+<td>Gör tillfällig sprite för spelare/vapen och placera ut på spelplanen</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>P1.1</td>
+<td>Implementera funktion för avlossning av skott med tillfällig sprite för kulan</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td>P1.1</td>
+<td>Definiera fysiska regler för kulan</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>E1</td>
+<td>Gör tillfällig sprite för en fiende</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>E1</td>
+<td>Definiera grundläggande fysiska regler för fiende</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Påbörja testning av hittills implementerade krav</td>
+<td>Ej påbörjad</td>
+<td>5</td>
+<td></td></tr>
+<tr><td></td>
+<td>Planering av iteration 2</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>19</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>15</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>15</td></tr>
+</tbody>
+</table>
