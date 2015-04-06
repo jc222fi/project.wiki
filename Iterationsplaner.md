@@ -74,7 +74,7 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 <td>Påbörja kravspecifikation</td>
 <td>Påbörjad</td>
 <td>5</td>
-<td></td>
+<td>2</td>
 </tr>
 <tr>
 <td>
@@ -89,7 +89,7 @@ Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 <td></td>
 <td>Summa</td>
 <td>18</td>
-<td>7</td>
+<td>13</td>
 </tr>
 <tr>
 <td></td>
