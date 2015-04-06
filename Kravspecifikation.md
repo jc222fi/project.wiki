@@ -34,7 +34,7 @@
 <tr><td>Hög</td>
 <td>P1.1</td>
 <td>Skjuta på kommando</td>
-<td>När användaren trycker på en knapp ska spelaren avlossa ett skott i angiven riktning</td>
+<td>När användaren trycker på en specifik knapp ska spelaren avlossa ett skott i angiven riktning</td>
 <td>P1</td>
 <td>Ej påbörjad</td>
 <td>Ej testad</td></tr>
