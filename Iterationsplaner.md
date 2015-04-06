@@ -175,11 +175,11 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>15</td></tr>
+<td>16</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>15</td></tr>
+<td>16</td></tr>
 </tbody>
 </table>
