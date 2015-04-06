@@ -1,7 +1,7 @@
 # Kravspecifikation  
 <table>
 <thead>
-<tr><th>Risknivå</th>
+<tr><th>Prioritet</th>
 <th>ID</th>
 <th>Krav</th>
 <th>Syfte</th>
