@@ -116,7 +116,7 @@ Första iterationen ägnades bland annat åt att färdigställa min projektvisio
 Läsa på om valda tekniker för utvecklingen, hur implementeras ljudfiler? 
 Vilka filformat? Vad styrs av Unity och vad styrs av C#? Hur sitter allt ihop?
 </td>
-<td>Påbörjad</td>
+<td>Färdig</td>
 <td>10</td>
 <td>7</td>
 </tr>
