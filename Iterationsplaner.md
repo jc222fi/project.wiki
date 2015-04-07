@@ -246,7 +246,7 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td></td></tr>
 <tr><td>P1.1</td>
 <td>Implementera funktion för avlossning av skott med tillfällig sprite för kulan</td>
-<td>Ej påbörjad</td>
+<td>Påbörjad</td>
 <td>3</td>
 <td></td></tr>
 <tr><td>P1.1</td>
