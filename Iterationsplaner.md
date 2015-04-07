@@ -161,7 +161,7 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <tbody>
 <tr><td>G1</td>
 <td>Skapa avgränsningen för spelplanen med tillfällig bakgrund</td>
-<td>Påbörjad</td>
+<td>Ej påbörjad</td>
 <td>1</td>
 <td></td></tr>
 <tr><td>P1</td>
@@ -231,12 +231,12 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <tbody>
 <tr><td>G1</td>
 <td>Skapa avgränsningen för spelplanen med tillfällig bakgrund</td>
-<td>Ej påbörjad</td>
+<td>Påbörjad</td>
 <td>1</td>
 <td></td></tr>
 <tr><td>P1</td>
 <td>Gör tillfällig sprite för spelare/vapen och placera ut på spelplanen</td>
-<td>Ej påbörjad</td>
+<td>Påbörjad</td>
 <td>1</td>
 <td></td></tr>
 <tr><td>P1.1</td>
