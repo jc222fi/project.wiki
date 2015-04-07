@@ -15,7 +15,7 @@
 <td>Spelplan</td>
 <td>Ytan som används i spelet, storleksdimension på avgränsningen</td>
 <td></td>
-<td>Ej påbörjad</td>
+<td>Påbörjad</td>
 <td>Ej testad</td></tr>
 <tr><td>Hög</td>
 <td>P1</td>
