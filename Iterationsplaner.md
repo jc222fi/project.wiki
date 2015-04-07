@@ -195,6 +195,11 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td>5</td>
 <td></td></tr>
 <tr><td></td>
+<td>Jobba med min kravspecifikation, revidera uppskrivna krav, är de fortfarande aktuella? Behöver jag ändra på något krav? Är det något krav som är överflödigt?</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
 <td>Planering av iteration 2</td>
 <td>Ej påbörjad</td>
 <td>3</td>
@@ -202,7 +207,7 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <tr><td></td>
 <td></td>
 <td>Summa</td>
-<td>19</td>
+<td>22</td>
 <td></td></tr>
 <tr><td></td>
 <td></td>
@@ -265,6 +270,11 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td>5</td>
 <td></td></tr>
 <tr><td></td>
+<td>Jobba med min kravspecifikation, revidera uppskrivna krav, är de fortfarande aktuella? Behöver jag ändra på något krav? Är det något krav som är överflödigt?</td>
+<td>Påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
 <td>Planering av iteration 2</td>
 <td>Ej påbörjad</td>
 <td>3</td>
@@ -272,7 +282,7 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <tr><td></td>
 <td></td>
 <td>Summa</td>
-<td>19</td>
+<td>22</td>
 <td></td></tr>
 <tr><td></td>
 <td></td>
