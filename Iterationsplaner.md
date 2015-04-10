@@ -236,19 +236,19 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <tbody>
 <tr><td>G1</td>
 <td>Skapa avgränsningen för spelplanen med tillfällig bakgrund</td>
-<td>Påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>0.5</td></tr>
 <tr><td>P1</td>
 <td>Gör tillfällig sprite för spelare/vapen och placera ut på spelplanen</td>
-<td>Påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>0.5</td></tr>
 <tr><td>P1.1</td>
 <td>Implementera funktion för avlossning av skott med tillfällig sprite för kulan</td>
-<td>Påbörjad</td>
+<td>Färdig</td>
 <td>3</td>
-<td></td></tr>
+<td>4</td></tr>
 <tr><td>P1.1</td>
 <td>Definiera fysiska regler för kulan</td>
 <td>Ej påbörjad</td>
@@ -283,7 +283,7 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td></td>
 <td>Summa</td>
 <td>22</td>
-<td></td></tr>
+<td>5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Tid sedan föregående iteration</td>
