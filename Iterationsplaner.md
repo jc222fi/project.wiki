@@ -248,12 +248,12 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td>Implementera funktion för avlossning av skott med tillfällig sprite för kulan</td>
 <td>Färdig</td>
 <td>3</td>
-<td>4</td></tr>
+<td>2</td></tr>
 <tr><td>P1.1</td>
-<td>Definiera fysiska regler för kulan</td>
+<td>Definiera grundläggande fysiska regler för kulan</td>
 <td>Ej påbörjad</td>
 <td>2</td>
-<td></td></tr>
+<td>2</td></tr>
 <tr><td>E1</td>
 <td>Gör tillfällig sprite för en fiende</td>
 <td>Ej påbörjad</td>
