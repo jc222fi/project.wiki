@@ -262,8 +262,8 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <tr><td>E1</td>
 <td>Definiera grundläggande fysiska regler för fiende</td>
 <td>Påbörjad</td>
-<td>1</td>
-<td></td></tr>
+<td>3</td>
+<td>1</td></tr>
 <tr><td></td>
 <td>Påbörja testning av hittills implementerade krav</td>
 <td>Ej påbörjad</td>
