@@ -256,13 +256,13 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td>3</td></tr>
 <tr><td>E1</td>
 <td>Gör tillfällig sprite för en fiende</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>0.5</td></tr>
 <tr><td>E1</td>
 <td>Definiera grundläggande fysiska regler för fiende</td>
-<td>Ej påbörjad</td>
-<td>3</td>
+<td>Påbörjad</td>
+<td>1</td>
 <td></td></tr>
 <tr><td></td>
 <td>Påbörja testning av hittills implementerade krav</td>
