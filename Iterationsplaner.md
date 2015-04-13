@@ -345,5 +345,25 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td>Ej påbörjad</td>
 <td>1</td>
 <td></td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>19</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>42.5</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>42.5</td></tr>
 </tbody>
 </table>
