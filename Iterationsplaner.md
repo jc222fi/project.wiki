@@ -300,3 +300,50 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 </table>
 
 ### Mål
+
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>E1.1</td>
+<td>Flygande fiende</td>
+<td>Fortsättning från iteration 1</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>P1.2</td>
+<td>Grundläggande funktion för sikte</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>E1.2</td>
+<td>Träff med skott/fiende</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Testning av hittills implementerade krav</td>
+<td>Ej påbörjad</td>
+<td>5</td>
+<td></td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td></td>
+<td>Fundera kring och skissa upp de idéer som kom upp under iteration 1</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Planering av iteration 3</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+</tbody>
+</table>
