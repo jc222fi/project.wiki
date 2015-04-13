@@ -248,7 +248,7 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td>Implementera funktion för avlossning av skott med tillfällig sprite för kulan</td>
 <td>Färdig</td>
 <td>3</td>
-<td>1</td></tr>
+<td>2</td></tr>
 <tr><td>P1.1</td>
 <td>Definiera grundläggande fysiska regler för kulan</td>
 <td>Färdig</td>
@@ -263,17 +263,17 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td>Definiera grundläggande fysiska regler för fiende</td>
 <td>Påbörjad</td>
 <td>3</td>
-<td>1</td></tr>
+<td>2</td></tr>
 <tr><td></td>
 <td>Påbörja testning av hittills implementerade krav</td>
-<td>Ej påbörjad</td>
+<td>Förflytta till nästa iteration</td>
 <td>5</td>
 <td></td></tr>
 <tr><td></td>
 <td>Jobba med min kravspecifikation, revidera uppskrivna krav, är de fortfarande aktuella? Behöver jag ändra på något krav? Är det något krav som är överflödigt?</td>
-<td>Påbörjad</td>
+<td>Färdig</td>
 <td>3</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td>Planering av iteration 2</td>
 <td>Ej påbörjad</td>
@@ -283,7 +283,7 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td></td>
 <td>Summa</td>
 <td>22</td>
-<td>5</td></tr>
+<td>9.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Tid sedan föregående iteration</td>
