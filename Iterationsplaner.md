@@ -278,14 +278,19 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td>1</td></tr>
 <tr><td></td>
 <td>Planering av iteration 2</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>3</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Färdig</td>
+<td>1</td>
 <td>1</td></tr>
 <tr><td></td>
 <td></td>
 <td>Summa</td>
-<td>22</td>
-<td>9.5</td></tr>
+<td>23</td>
+<td>10.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Tid sedan föregående iteration</td>
@@ -295,7 +300,7 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>42.5</td></tr>
+<td>43.5</td></tr>
 </tbody>
 </table>
 
@@ -359,11 +364,80 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>42.5</td></tr>
+<td>43.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>42.5</td></tr>
+<td>43.5</td></tr>
+</tbody>
+</table>
+
+## Iteration 3  
+### Tidsrapport iteration 2
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>E1.1</td>
+<td>Flygande fiende</td>
+<td>Fortsättning från iteration 1</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>P1.2</td>
+<td>Grundläggande funktion för sikte</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>E1.2</td>
+<td>Träff med skott/fiende</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Testning av hittills implementerade krav</td>
+<td>Ej påbörjad</td>
+<td>5</td>
+<td></td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td></td>
+<td>Fundera kring och skissa upp de idéer som kom upp under iteration 1</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Planering av iteration 3</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>19</td>
+<td>1</td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>43.5</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>44.5</td></tr>
 </tbody>
 </table>
