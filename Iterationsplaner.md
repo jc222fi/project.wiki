@@ -278,7 +278,7 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td>Planering av iteration 2</td>
 <td>Ej påbörjad</td>
 <td>3</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td></td>
 <td>Summa</td>
@@ -293,6 +293,6 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>33</td></tr>
+<td>42.5</td></tr>
 </tbody>
 </table>
