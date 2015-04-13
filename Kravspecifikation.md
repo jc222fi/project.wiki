@@ -22,21 +22,21 @@
 <td>Spelare</td>
 <td>Vapnet/spelarkaraktären som användaren styr och har kontroll över</td>
 <td></td>
-<td>Ej påbörjad</td>
+<td>Påbörjad</td>
 <td>Ej testad</td></tr>
 <tr><td>Hög</td>
 <td>E1</td>
 <td>Fiende</td>
 <td>Fåglarna/fienderna som användaren ska skjuta ner</td>
 <td></td>
-<td>Ej påbörjad</td>
+<td>Påbörjad</td>
 <td>Ej testad</td></tr>
 <tr><td>Hög</td>
 <td>P1.1</td>
 <td>Skjuta på kommando</td>
 <td>När användaren trycker på en specifik knapp ska spelaren avlossa ett skott i angiven riktning</td>
 <td>P1</td>
-<td>Ej påbörjad</td>
+<td>Påbörjad</td>
 <td>Ej testad</td></tr>
 <tr><td>Medel</td>
 <td>P1.2</td>
