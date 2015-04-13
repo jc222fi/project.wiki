@@ -223,6 +223,8 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 </table>
 
 ## Iteration 2
+### Analys iteration 1
+Mitt mål under iteration 1 var att skapa en grund för att göra min logik för spelet, såsom avgränsa för spelplanens yta, ha tillfällig grafik för fåglar/finder och spelare så att jag kan testa de funktioner som jag kodar så att de till att börja med fungerar över huvud taget. Då jag inte haft riktigt koll på hur tester för ett spel bör genomföras och dokumenteras har jag fått flytta fram den faktiska testningen till iteration 2, jag planerar där ha användarfall och även att ha någon i min närhet som kan testa de grundläggande funktioner som hittills finns. På den workshop vi hade i parallellkursen kom det fram många idéer om bland annat bonusbanor och förslag om hur man förlorar, ska det vara tidsbegränsat? Poängbegränsat? Baserat på antal missar? Minuspoäng för missar? Allt detta har jag tänkt fundera kring vid min revision av kravspecifikationen under iteration 2.
 
 ### Tidsrapport iteration 1  
 <table>
@@ -296,3 +298,5 @@ Denna iteration är det dags att påbörja själva spelet, jag kommer inlednings
 <td>42.5</td></tr>
 </tbody>
 </table>
+
+### Mål
