@@ -388,47 +388,52 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td>Flygande fiende</td>
 <td>Fortsättning från iteration 1</td>
 <td>2</td>
-<td></td></tr>
+<td>2</td></tr>
 <tr><td>P1.2</td>
 <td>Grundläggande funktion för sikte</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>2</td>
-<td></td></tr>
+<td>1.5</td></tr>
 <tr><td>E1.2</td>
 <td>Träff med skott/fiende</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>3</td>
-<td></td></tr>
+<td>2</td></tr>
 <tr><td></td>
 <td>Testning av hittills implementerade krav</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>5</td>
-<td></td></tr>
+<td>2.5</td></tr>
 <tr><td></td>
 <td>Löpande dokumentation</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>2</td>
-<td></td></tr>
+<td>1.5</td></tr>
 <tr><td></td>
 <td>Fundera kring och skissa upp de idéer som kom upp under iteration 1</td>
-<td>Ej påbörjad</td>
+<td>Påbörjad</td>
 <td>3</td>
-<td></td></tr>
+<td>2</td></tr>
 <tr><td></td>
 <td>Planering av iteration 3</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td>Handledarmöte</td>
 <td>Färdig</td>
 <td>1</td>
 <td>1</td></tr>
 <tr><td></td>
+<td>Publicera applikation</td>
+<td>Färdig</td>
+<td></td>
+<td>0.5</td></tr>
+<tr><td></td>
 <td></td>
 <td>Summa</td>
 <td>19</td>
-<td>1</td></tr>
+<td>15</td></tr>
 <tr><td></td>
 <td></td>
 <td>Tid sedan föregående iteration</td>
@@ -438,6 +443,6 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>44.5</td></tr>
+<td>58.5</td></tr>
 </tbody>
 </table>
