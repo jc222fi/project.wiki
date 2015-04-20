@@ -5,6 +5,7 @@
 * [Iteration 0](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner)
 * [Iteration 1](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#iteration-1)
 * [Iteration 2](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#iteration-2)
+* [Iteration 3](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#iteration-3)
 
 ## Tidsrapporter
 * [Tidsrapport Iteration -1](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#tidsrapport-iteration--1)  
