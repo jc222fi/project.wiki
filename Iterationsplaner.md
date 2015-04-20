@@ -373,7 +373,10 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 </tbody>
 </table>
 
-## Iteration 3  
+## Iteration 3 
+### Analys iteration 2
+Iteration 2 ägnades till stor del åt att implementera fler krav som ökar spelupplevelsen, man kan numera sikta med piltangenterna och fienden dör när den träffas av ett skott. Det återstår fortfarande en del högriskkrav, exempelvis antal fiender och poängräkning, men det är de kraven jag kommer ägna mig åt under iteration 3. Vid slutet av denna iteration ska de återstående högriskkraven vara implementerade och man ska kunna förlora och poäng ska räknas.
+ 
 ### Tidsrapport iteration 2
 <table>
 <thead>
@@ -439,6 +442,84 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td>Tid sedan föregående iteration</td>
 <td></td>
 <td>43.5</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>58.5</td></tr>
+</tbody>
+</table>
+
+### Mål
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>S1</td>
+<td>Poängräkning</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>G1.1</td>
+<td>Game over</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>E1.3</td>
+<td>Fixa funktionalitet för antal fiender</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td>P1.1</td>
+<td>Inför fler begränsningar på skjutfunktionen, "cool-down"</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>P1.2</td>
+<td>Begränsa vinklar för sikte</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Planering av iteration 4</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Testning</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Revidera kravspecifikation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td></td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>58.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
