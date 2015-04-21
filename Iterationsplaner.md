@@ -491,6 +491,11 @@ Iteration 2 ägnades till stor del åt att implementera fler krav som ökar spel
 <td>1</td>
 <td>1</td></tr>
 <tr><td></td>
+<td>Skissa färdigt slutliga idéer</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
 <td>Planering av iteration 4</td>
 <td>Ej påbörjad</td>
 <td>1</td>
@@ -513,7 +518,7 @@ Iteration 2 ägnades till stor del åt att implementera fler krav som ökar spel
 <tr><td></td>
 <td></td>
 <td>Summa</td>
-<td></td>
+<td>15</td>
 <td></td></tr>
 <tr><td></td>
 <td></td>
