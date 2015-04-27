@@ -606,7 +606,7 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td>
 <td>Summa</td>
 <td>15</td>
-<td>14</td></tr>
+<td>15.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Tid sedan föregående iteration</td>
@@ -616,7 +616,7 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>72.5</td></tr>
+<td>74</td></tr>
 </tbody>
 </table>
 
@@ -684,11 +684,11 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>72.5</td></tr>
+<td>74</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>72.5</td></tr>
+<td>74</td></tr>
 </tbody>
 </table>
