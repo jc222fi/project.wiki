@@ -584,9 +584,9 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>1</td></tr>
 <tr><td></td>
 <td>Planering av iteration 4</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td>Testning</td>
 <td>Färdig</td>
@@ -599,9 +599,9 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>1</td></tr>
 <tr><td></td>
 <td>Revidera kravspecifikation</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>0.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Summa</td>
