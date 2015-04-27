@@ -571,7 +571,7 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>Begränsa vinklar för sikte</td>
 <td>Påbörjad</td>
 <td>1</td>
-<td>1</td></tr>
+<td>2</td></tr>
 <tr><td></td>
 <td>Handledarmöte</td>
 <td>Färdig</td>
@@ -606,7 +606,7 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td>
 <td>Summa</td>
 <td>15</td>
-<td></td></tr>
+<td>14</td></tr>
 <tr><td></td>
 <td></td>
 <td>Tid sedan föregående iteration</td>
@@ -616,6 +616,6 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>58.5</td></tr>
+<td>72.5</td></tr>
 </tbody>
 </table>
