@@ -532,3 +532,90 @@ Iteration 2 ägnades till stor del åt att implementera fler krav som ökar spel
 <td>58.5</td></tr>
 </tbody>
 </table>
+
+## Iteration 4  
+### Analys iteration 3
+Iteration 3 har till största delen ägnats åt att implementera mina sista högriskkrav, vilket jag har lyckats med. Alla krav är inte inte implementerade fullt ut, det finns fortfarande delar och ytterligare begränsningar och regler som ska ordnas. Men på det stora hela är det ett spel som går att spela.
+
+### Tidsrapport iteration 3
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>S1</td>
+<td>Poängräkning</td>
+<td>Färdig</td>
+<td>2</td>
+<td>3.5</td></tr>
+<tr><td>G1.1</td>
+<td>Game over</td>
+<td>Färdig</td>
+<td>2</td>
+<td>2</td></tr>
+<tr><td>E1.3</td>
+<td>Fixa funktionalitet för antal fiender</td>
+<td>Färdig</td>
+<td>3</td>
+<td>1.5</td></tr>
+<tr><td>P1.1</td>
+<td>Inför fler begränsningar på skjutfunktionen, "cool-down"</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td>P1.2</td>
+<td>Begränsa vinklar för sikte</td>
+<td>Påbörjad</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Skissa färdigt slutliga idéer</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Planering av iteration 4</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Testning</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Revidera kravspecifikation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>15</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>58.5</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>58.5</td></tr>
+</tbody>
+</table>
