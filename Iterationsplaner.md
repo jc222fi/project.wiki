@@ -656,9 +656,19 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>1</td>
 <td></td></tr>
 <tr><td></td>
+<td>Fundera över ytterligare funktionalitet, bonusbana? Olika vapen? Olika karaktärer? Gravity på vapnets kula?</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td></td>
 <td>Testning</td>
 <td>Ej påbörjad</td>
 <td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Omarbeta vision för att passa tiden som är kvar</td>
+<td>Ej påbörjad</td>
+<td>2</td>
 <td></td></tr>
 <tr><td></td>
 <td>Revidera kravspecifikation</td>
@@ -678,7 +688,7 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <tr><td></td>
 <td></td>
 <td>Summa</td>
-<td>15</td>
+<td>19</td>
 <td></td></tr>
 <tr><td></td>
 <td></td>
