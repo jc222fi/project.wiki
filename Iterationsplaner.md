@@ -702,3 +702,87 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>74</td></tr>
 </tbody>
 </table>
+
+## Iteration 5  
+### Tidsrapport iteration 4
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>P1.2</td>
+<td>Begränsa vinklar för sikte</td>
+<td>Fortsättning sedan föregående iteration</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>G1.1</td>
+<td>Visa samlad poäng när spelet är slut</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>G1.2</td>
+<td>Startmeny visas med instruktioner och alternativ "New Game"</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td>E1.5</td>
+<td>Grundläggande funktionalitet för en miss</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Fundera över ytterligare funktionalitet, bonusbana? Olika vapen? Olika karaktärer? Gravity på vapnets kula?</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td></td>
+<td>Testning</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Omarbeta vision för att passa tiden som är kvar</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td></td>
+<td>Revidera kravspecifikation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Planera iteration 5</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>19</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>74</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>74</td></tr>
+</tbody>
+</table>
