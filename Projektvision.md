@@ -26,7 +26,7 @@ Medelålders föräldrar med barn som passerat småbarnsåldern.
 **Nackdelar:** Specifik konsol, separate pistol, dålig grafik
 
 ### Marknad
-I dagens läge sitter nästan alla med en smartphone, och oavsett vilken smartphone man har finns det spel att tillgå. En fördel med att använda Unity i utvecklingen är att det stödjer utveckling för de vanligaste smartphones och operativsystem.
+I dagens läge sitter nästan alla med en laptop, i många kommuner får till och med eleverna en laptop av skolan. Mitt spel ska i första hand levereras till Unity Webplayer, men en fördel med att använda Unity i utvecklingen är att det stödjer utveckling för de flesta plattformar vilket öppnar för att även utveckla för smartphones.
 
 Både Duck Hunt och Space Invaders är klassiska spel, GooseChase tar det bästa från båda världar och gör en än mer tilltalande spelprodukt med bättre tillgänglighet. Fokus ligger även på enkelhet så att vem som helst kan spela spelet även utan förkunskaper eller brinnande spelintresse.
 
