@@ -718,7 +718,7 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>Begränsa vinklar för sikte</td>
 <td>Fortsättning sedan föregående iteration</td>
 <td>2</td>
-<td></td></tr>
+<td>3.5</td></tr>
 <tr><td>G1.1</td>
 <td>Visa samlad poäng när spelet är slut</td>
 <td>Ej påbörjad</td>
