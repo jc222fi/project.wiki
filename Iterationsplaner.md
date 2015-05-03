@@ -721,14 +721,14 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>3.5</td></tr>
 <tr><td>G1.1</td>
 <td>Visa samlad poäng när spelet är slut</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>2</td>
-<td></td></tr>
+<td>1.5</td></tr>
 <tr><td>G1.2</td>
 <td>Startmeny visas med instruktioner och alternativ "New Game"</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>3</td>
-<td></td></tr>
+<td>1.5</td></tr>
 <tr><td>E1.5</td>
 <td>Grundläggande funktionalitet för en miss</td>
 <td>Ej påbörjad</td>
@@ -736,14 +736,14 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td></tr>
 <tr><td></td>
 <td>Handledarmöte</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td>Fundera över ytterligare funktionalitet, bonusbana? Olika vapen? Olika karaktärer? Gravity på vapnets kula?</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>2</td>
-<td></td></tr>
+<td>2</td></tr>
 <tr><td></td>
 <td>Testning</td>
 <td>Ej påbörjad</td>
@@ -751,9 +751,9 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td></tr>
 <tr><td></td>
 <td>Omarbeta vision för att passa tiden som är kvar</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>2</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td>Revidera kravspecifikation</td>
 <td>Ej påbörjad</td>
