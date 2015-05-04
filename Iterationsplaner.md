@@ -276,6 +276,11 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td>Färdig</td>
 <td>3</td>
 <td>1</td></tr>
+<tr><th></th>
+<th>Workshop</th>
+<th>Färdig</th>
+<th>3</th>
+<th>3</th></tr>
 <tr><td></td>
 <td>Planering av iteration 2</td>
 <td>Färdig</td>
@@ -290,7 +295,7 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td></td>
 <td>Summa</td>
 <td>23</td>
-<td>10.5</td></tr>
+<td>13.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Tid sedan föregående iteration</td>
@@ -300,7 +305,7 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>43.5</td></tr>
+<td>46.5</td></tr>
 </tbody>
 </table>
 
@@ -364,12 +369,12 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>43.5</td></tr>
+<td>46.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>43.5</td></tr>
+<td>46.5</td></tr>
 </tbody>
 </table>
 
@@ -441,12 +446,12 @@ Iteration 2 ägnades till stor del åt att implementera fler krav som ökar spel
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>43.5</td></tr>
+<td>46.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>58.5</td></tr>
+<td>61.5</td></tr>
 </tbody>
 </table>
 
@@ -524,7 +529,7 @@ Iteration 2 ägnades till stor del åt att implementera fler krav som ökar spel
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>58.5</td></tr>
+<td>61.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
@@ -611,12 +616,12 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>58.5</td></tr>
+<td>61.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>74</td></tr>
+<td>77</td></tr>
 </tbody>
 </table>
 
@@ -694,12 +699,12 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>74</td></tr>
+<td>77</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>74</td></tr>
+<td>77</td></tr>
 </tbody>
 </table>
 
@@ -778,11 +783,11 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>74</td></tr>
+<td>77</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>74</td></tr>
+<td>77</td></tr>
 </tbody>
 </table>
