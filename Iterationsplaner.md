@@ -795,7 +795,101 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 </tbody>
 </table>
 
-## Mål
+### Mål
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>E1.5</td>
+<td>Miss, fortsättning från föregående iteration</td>
+<td>Påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>P1.2</td>
+<td>"Begränsning vinklar"</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td>G1.4</td>
+<td>Bonsubana, scenery</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>G1.4</td>
+<td>Bonusbana trigger</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>G1.4</td>
+<td>Ta med poäng till bonusbanan</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>P1.3</td>
+<td>Spelfågel, grafik</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>P1.4</td>
+<td>Styra fågel</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Testning</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Workshop</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Revidera kravspecifikation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Planering iteration 6</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>18</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>93</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>93</td></tr>
+</tbody>
+</table>
+
+## Iteration 6  
+### Tidsrapport iteration 5
 <table>
 <thead>
 <tr><th>Krav</th>
@@ -844,7 +938,7 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <td>Handledarmöte</td>
 <td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td>Testning</td>
 <td>Ej påbörjad</td>
@@ -874,7 +968,7 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <td></td>
 <td>Summa</td>
 <td>18</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td></td>
 <td>Tid sedan föregående iteration</td>
@@ -884,6 +978,6 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>93</td></tr>
+<td>94</td></tr>
 </tbody>
 </table>
