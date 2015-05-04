@@ -709,6 +709,9 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 </table>
 
 ## Iteration 5  
+### Analys iteration 4
+Har fortfarande stora problem med begränsning av vinklar, det är inget jättestort problem för spelets skull men det är något jag har hängt upp mig på. Hade över lag väldigt låg motivationsnivå hela veckan, var väldigt kämpigt att sitta ner och arbeta med det jag skulle, och det blev inte bättre eftersom jag inte lyckats lösa ett problem som jag nästintill spenderat en halv "arbetsvecka" på. Dags att ta nya tag inför den här iterationen.
+
 ### Tidsrapport iteration 4
 <table>
 <thead>
@@ -784,6 +787,99 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>Tid sedan föregående iteration</td>
 <td></td>
 <td>77</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>93</td></tr>
+</tbody>
+</table>
+
+## Mål
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>E1.5</td>
+<td>Miss, fortsättning från föregående iteration</td>
+<td>Påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>P1.2</td>
+<td>"Begränsning vinklar"</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td>G1.4</td>
+<td>Bonsubana, scenery</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>G1.4</td>
+<td>Bonusbana trigger</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>G1.4</td>
+<td>Ta med poäng till bonusbanan</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>P1.3</td>
+<td>Spelfågel, grafik</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>P1.4</td>
+<td>Styra fågel</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Färdig</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Testning</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Workshop</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Revidera kravspecifikation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Planering iteration 6</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>18</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>93</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
