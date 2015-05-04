@@ -276,11 +276,11 @@ Mitt mål under iteration 1 var att skapa en grund för att göra min logik för
 <td>Färdig</td>
 <td>3</td>
 <td>1</td></tr>
-<tr><th></th>
-<th>Workshop</th>
-<th>Färdig</th>
-<th>3</th>
-<th>3</th></tr>
+<tr><td></td>
+<td>Workshop</td>
+<td>Färdig</td>
+<td>3</td>
+<td>3</td></tr>
 <tr><td></td>
 <td>Planering av iteration 2</td>
 <td>Färdig</td>
@@ -736,9 +736,9 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>1.5</td></tr>
 <tr><td>E1.5</td>
 <td>Grundläggande funktionalitet för en miss</td>
-<td>Ej påbörjad</td>
+<td>Påbörjad</td>
 <td>3</td>
-<td></td></tr>
+<td>2</td></tr>
 <tr><td></td>
 <td>Handledarmöte</td>
 <td>Färdig</td>
@@ -751,9 +751,9 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>2</td></tr>
 <tr><td></td>
 <td>Testning</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td>Omarbeta vision för att passa tiden som är kvar</td>
 <td>Färdig</td>
@@ -761,19 +761,19 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td>1</td></tr>
 <tr><td></td>
 <td>Revidera kravspecifikation</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>0.5</td></tr>
 <tr><td></td>
 <td>Planera iteration 5</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td>Löpande dokumentation</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td></td>
 <td>Summa</td>
