@@ -830,15 +830,15 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <td>Ej påbörjad</td>
 <td>1</td>
 <td></td></tr>
-<tr><td>P1.3</td>
-<td>Spelfågel, grafik</td>
+<tr><td>E1.4</td>
+<td>Olika fiender</td>
 <td>Ej påbörjad</td>
-<td>1</td>
+<td>3</td>
 <td></td></tr>
-<tr><td>P1.4</td>
-<td>Styra fågel</td>
+<tr><td>S1.1</td>
+<td>Varierande poäng</td>
 <td>Ej påbörjad</td>
-<td>1</td>
+<td>2</td>
 <td></td></tr>
 <tr><td></td>
 <td>Handledarmöte</td>
@@ -924,15 +924,15 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <td>Ej påbörjad</td>
 <td>1</td>
 <td></td></tr>
-<tr><td>P1.3</td>
-<td>Spelfågel, grafik</td>
+<tr><td>E1.4</td>
+<td>Olika fiender</td>
 <td>Ej påbörjad</td>
-<td>1</td>
+<td>3</td>
 <td></td></tr>
-<tr><td>P1.4</td>
-<td>Styra fågel</td>
+<tr><td>S1.1</td>
+<td>Varierande poäng</td>
 <td>Ej påbörjad</td>
-<td>1</td>
+<td>2</td>
 <td></td></tr>
 <tr><td></td>
 <td>Handledarmöte</td>
