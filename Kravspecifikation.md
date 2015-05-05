@@ -42,7 +42,7 @@
 <tr><td>Medel</td>
 <td>P1.2</td>
 <td>Sikte</td>
-<td>Användaren ska kunna styra vart man vill skjuta, inom vissa ramar</td>
+<td>Användaren ska kunna styra vart man vill skjuta, inom vissa ramar. Skjuter man utanför ramarna får man ett felmeddelande, efter 5st är det game over.</td>
 <td>P1.1</td>
 <td>Ej påbörjad</td>
 <td>Ej testad</td></tr>
@@ -81,6 +81,41 @@
 <td>E1.1</td>
 <td>Ej påbörjad</td>
 <td>Ej testad</td></tr>
+<tr><td></td>
+<td>G1.4</td>
+<td>Bonusbana</td>
+<td>När du kommit över en viss poänggräns triggas en bonusbana</td>
+<td>S1</td>
+<td>Ej påbörjad</td>
+<td>Ej testad</td></tr>
+<tr><td></td>
+<td>P1.3</td>
+<td>Spelare</td>
+<td>Fågel som spelare till bonusbanan</td>
+<td>G1.4</td>
+<td>Ej påbörjad</td>
+<td>Ej testad</td></tr>
+<tr><td></td>
+<td>P1.4</td>
+<td>Kontroller</td>
+<td>Styra fågel</td>
+<td>P1.3</td>
+<td>Ej påbörjad</td>
+<td>Ej testad</td></tr>
+<tr><td></td>
+<td>E1.6</td>
+<td>Fiender</td>
+<td>Promerande människor, redo att prickas av en fågelskit</td>
+<td>G.14</td>
+<td>Ej påbörjad</td>
+<td>Ej testad</td></tr>
+<tr><td></td>
+<td>G1.5</td>
+<td>Game Over</td>
+<td>Den slutliga game over, när/om man kommit till bonusbanan och spelet tar slut</td>
+<td></td>
+<td>Ej påbörjad</td>
+<td>Ej testad</td></tr>
 </tbody>
 </table>
 
@@ -111,14 +146,14 @@
 <td>Ej påbörjad</td>
 <td>Ej testad</td></tr>
 <tr><td>Låg</td>
-<td>G1.3</td>
+<td>G1.2</td>
 <td>Startmeny/pausmeny</td>
 <td>När spelet inleds eller om spelaren trycker på Esc ska en meny visas</td>
 <td>G1</td>
 <td>Ej påbörjad</td>
 <td>Ej testad</td></tr>
 <tr><td>Medel</td>
-<td>G1.4</td>
+<td>G1.3</td>
 <td>Ljudeffekter</td>
 <td>Vid specifika händelser ska ljudeffekter spelas</td>
 <td>G1</td>
