@@ -873,7 +873,7 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <tr><td></td>
 <td></td>
 <td>Summa</td>
-<td>18</td>
+<td>21</td>
 <td></td></tr>
 <tr><td></td>
 <td></td>
@@ -967,7 +967,7 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <tr><td></td>
 <td></td>
 <td>Summa</td>
-<td>18</td>
+<td>21</td>
 <td>1</td></tr>
 <tr><td></td>
 <td></td>
