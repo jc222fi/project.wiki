@@ -888,7 +888,10 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 </tbody>
 </table>
 
-## Iteration 6  
+## Iteration 6 
+### Analys iteration 5
+Arbetet flöt på bra i början av veckan, men jag blev dessvärre magsjuk under andra halvan och fick inte mycket gjort. Hade tur att jag för en gångs skull kom igång ordentligt i början av veckan, så jag fick gjort en del ändå.
+
 ### Tidsrapport iteration 5
 <table>
 <thead>
@@ -901,39 +904,39 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <tbody>
 <tr><td>E1.5</td>
 <td>Miss, fortsättning från föregående iteration</td>
-<td>Påbörjad</td>
+<td>Färdig</td>
 <td>2</td>
-<td></td></tr>
+<td>2</td></tr>
 <tr><td>P1.2</td>
 <td>"Begränsning vinklar"</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>3</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td>G1.4</td>
 <td>Bonsubana, scenery</td>
-<td>Ej påbörjad</td>
+<td>Fortsättning nästa iteration</td>
 <td>1</td>
 <td></td></tr>
 <tr><td>G1.4</td>
 <td>Bonusbana trigger</td>
-<td>Ej påbörjad</td>
+<td>Fortsättning nästa iteraiton</td>
 <td>1</td>
 <td></td></tr>
 <tr><td>G1.4</td>
 <td>Ta med poäng till bonusbanan</td>
-<td>Ej påbörjad</td>
+<td>Fortsättning nästa iteration</td>
 <td>1</td>
 <td></td></tr>
 <tr><td>E1.4</td>
 <td>Olika fiender</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>3</td>
-<td></td></tr>
+<td>1.5</td></tr>
 <tr><td>S1.1</td>
 <td>Varierande poäng</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>2</td>
-<td></td></tr>
+<td>1</td></tr>
 <tr><td></td>
 <td>Handledarmöte</td>
 <td>Färdig</td>
@@ -941,34 +944,39 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <td>1</td></tr>
 <tr><td></td>
 <td>Testning</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>1</td></tr>
+<tr><td></td>
+<td>Förberedelse Workshop</td>
+<td>Färdig</td>
+<td></td>
+<td>2.5</td></tr>
 <tr><td></td>
 <td>Workshop</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>3</td>
-<td></td></tr>
+<td>2.5</td></tr>
 <tr><td></td>
 <td>Revidera kravspecifikation</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>0.5</td></tr>
 <tr><td></td>
 <td>Löpande dokumentation</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
-<td></td></tr>
+<td>0.5</td></tr>
 <tr><td></td>
 <td>Planering iteration 6</td>
-<td>Ej påbörjad</td>
+<td>Färdig</td>
 <td>1</td>
 <td></td></tr>
 <tr><td></td>
 <td></td>
 <td>Summa</td>
 <td>21</td>
-<td>1</td></tr>
+<td>14.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Tid sedan föregående iteration</td>
@@ -978,6 +986,6 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>94</td></tr>
+<td>107.5</td></tr>
 </tbody>
 </table>
