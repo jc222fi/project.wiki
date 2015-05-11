@@ -989,3 +989,75 @@ Arbetet flöt på bra i början av veckan, men jag blev dessvärre magsjuk under
 <td>107.5</td></tr>
 </tbody>
 </table>
+### Mål
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>G1.4</td>
+<td>Bonusbana Scenery</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>G1.4</td>
+<td>Bonusbana trigger</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>G1.4</td>
+<td>T amed poäng till bonsubana</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td>E1</td>
+<td>Grafik fåglar</td>
+<td>Ej påbörjad</td>
+<td>4</td>
+<td></td></tr>
+<tr><td>G1</td>
+<td>Grafik bakgrund</td>
+<td>Ej påbörjad</td>
+<td>5</td>
+<td></td></tr>
+<tr><td>G1.3</td>
+<td>Ljudeffekter</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Testning</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Planering iteration 7</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>18</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>107.5</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>107.5</td></tr>
+</tbody>
+</table>
