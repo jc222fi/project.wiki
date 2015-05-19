@@ -1061,3 +1061,156 @@ Arbetet flöt på bra i början av veckan, men jag blev dessvärre magsjuk under
 <td>107.5</td></tr>
 </tbody>
 </table>
+
+## Iteration 7  
+### Analys iteration 6
+Under förra iterationen koncentrerade jag mig mer på det grafiska för att höja spelupplevelsen. Jag personligen tycker grafik och utseende är ganska viktigt för spelupplevelsen, ett snyggt spel är extra intressant för min del. Jag tycker om att måla och är väldigt konstintresserad och kreativ, men jag har märkt att det är inte min starka sida att skapa grafik med en dator mus. Hade förmodligen gått extremt mycket bättre och blivit väldigt mycket bättre resultat om jag hade fått måla på mina egna villkor och sedan magiskt överfört dessa bilder till mitt spel. Dessvärre går ju inte detta, så det tog avsevärt mycket längre tid för mig att skapa den grafik som jag fixat, och jag är allt annat än nöjd.
+###Tidsrapport iteration 6
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>G1.4</td>
+<td>Bonusbana Scenery</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1.5</td></tr>
+<tr><td>G1.4</td>
+<td>Bonusbana trigger</td>
+<td>Färdig</td>
+<td>1</td>
+<td>0.5</td></tr>
+<tr><td>G1.4</td>
+<td>T amed poäng till bonsubana</td>
+<td>Färdig</td>
+<td>1</td>
+<td>0.5</td></tr>
+<tr><td>E1</td>
+<td>Grafik fåglar</td>
+<td>Färdig</td>
+<td>4</td>
+<td>6</td></tr>
+<tr><td>G1</td>
+<td>Grafik bakgrund</td>
+<td>Färdig</td>
+<td>5</td>
+<td>6</td></tr>
+<tr><td>G1.3</td>
+<td>Ljudeffekter</td>
+<td>Färdig</td>
+<td>3</td>
+<td>4</td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Testning</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Planering iteration 7</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>18</td>
+<td>21.5</td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>107.5</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>129</td></tr>
+</tbody>
+</table>
+###Mål
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>G1.4</td>
+<td>Visuell Game Timer</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td>G1.2</td>
+<td>Startmeny grafik</td>
+<td>Ej påbörjad</td>
+<td>5</td>
+<td></td></tr>
+<tr><td>P1.4</td>
+<td>Kontroller bonusbana</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td>E1.6</td>
+<td>Fiender bonusbana</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Förberedelse Workshop</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td></td>
+<td>Workshop</td>
+<td>Ej påbörjad</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Testning</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Planering iteration 8</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>22</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>129</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>129</td></tr>
+</tbody>
+</table>
