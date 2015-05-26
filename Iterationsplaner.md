@@ -1268,7 +1268,7 @@ Denna iteration har till största delen ägnats åt att "knyta ihop säcken", ja
 <td>Färdig</td>
 <td></td>
 <td>1.5</td></tr>
-<tr><td></td>
+<tr><td>G1.3</td>
 <td>Ljudeffekter döende fiende</td>
 <td>Påbörjad</td>
 <td></td>
@@ -1298,6 +1298,120 @@ Denna iteration har till största delen ägnats åt att "knyta ihop säcken", ja
 <td>Tid sedan föregående iteration</td>
 <td></td>
 <td>129</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>156</td></tr>
+</tbody>
+</table>
+### Mål
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td></td>
+<td>Användartestning med gruppen</td>
+<td>Ej påbörjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td>Korrigera efter åsikter från min testpanel</td>
+<td>Ej färdig</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Städa upp i min kod</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td></td>
+<td>Dokumentation enligt instruktioner för båda kurserna</td>
+<td>Ej påbörjad</td>
+<td>8</td>
+<td></td></tr>
+<tr><td></td>
+<td>Förbered material och öva inför presentation</td>
+<td>Ej påbörjad</td>
+<td>5</td>
+<td></td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Ej påbärjad</td>
+<td>1</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>20</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>156</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>156</td></tr>
+</tbody>
+</table>
+### Tidsrapport iteration 8
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td></td>
+<td>Användartestning med gruppen</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Korrigera efter åsikter från min testpanel</td>
+<td>Ej färdig</td>
+<td>3</td>
+<td></td></tr>
+<tr><td></td>
+<td>Städa upp i min kod</td>
+<td>Ej påbörjad</td>
+<td>2</td>
+<td></td></tr>
+<tr><td></td>
+<td>Dokumentation enligt instruktioner för båda kurserna</td>
+<td>Ej påbörjad</td>
+<td>8</td>
+<td></td></tr>
+<tr><td></td>
+<td>Förbered material och öva inför presentation</td>
+<td>Ej påbörjad</td>
+<td>5</td>
+<td></td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>20</td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>156</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
