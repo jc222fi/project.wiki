@@ -1214,3 +1214,94 @@ Under förra iterationen koncentrerade jag mig mer på det grafiska för att hö
 <td>129</td></tr>
 </tbody>
 </table>
+
+## Iteration 8
+### Analys iteration 7
+Denna iteration har till största delen ägnats åt att "knyta ihop säcken", jag har fixat grundläggande funktionalitet till bonusbanan så att den kan spelas även om den är långt ifrån helt färdig och genomarbetad. Jag har under veckan bett familj, vänner och bekanta med olika bakgrund och ålder att testa spelet och bett de anteckna vad de tyckt var dåligt/saknas eller vad som kunde förbättras/förändras. Jag har tänkt använda några timmar på nästa veckas iteration åt att göra dessa ändringar baserat på vad min testpanel har uttalat sig om, samtidigt som jag tänkt städa upp i min kod lite.
+### Tidsrapport iteration 7
+<table>
+<thead>
+<tr><th>Krav</th>
+<th>Uppgift</th>
+<th>Status</th>
+<th>Skattad tid</th>
+<th>Verklig tid</th></tr>
+</thead>
+<tbody>
+<tr><td>G1.4</td>
+<td>Visuell Game Timer</td>
+<td>Färdig</td>
+<td>2</td>
+<td>1.5</td></tr>
+<tr><td>G1.2</td>
+<td>Startmeny grafik</td>
+<td>Färdig</td>
+<td>5</td>
+<td>7</td></tr>
+<tr><td>P1.4</td>
+<td>Kontroller bonusbana</td>
+<td>Färdig</td>
+<td>3</td>
+<td>2</td></tr>
+<tr><td>E1.6</td>
+<td>Fiender bonusbana</td>
+<td>Färdig</td>
+<td>3</td>
+<td>3</td></tr>
+<tr><td></td>
+<td>Handledarmöte</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Förberedelse Workshop</td>
+<td>Färdig</td>
+<td>2</td>
+<td>2</td></tr>
+<tr><td></td>
+<td>Workshop</td>
+<td>Färdig</td>
+<td>3</td>
+<td>3</td></tr>
+<tr><td></td>
+<td>Fortnox föreläsning</td>
+<td>Färdig</td>
+<td></td>
+<td>1.5</td></tr>
+<tr><td></td>
+<td>Ljudeffekter döende fiende</td>
+<td>Påbörjad</td>
+<td></td>
+<td>3</td></tr>
+<tr><td></td>
+<td>Löpande dokumentation</td>
+<td>Färdig</td>
+<td>1</td>
+<td>2</td></tr>
+<tr><td></td>
+<td>Testning</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td>Planering iteration 8</td>
+<td>Färdig</td>
+<td>1</td>
+<td>1</td></tr>
+<tr><td></td>
+<td></td>
+<td>Summa</td>
+<td>22</td>
+<td>28</td></tr>
+<tr><td></td>
+<td></td>
+<td>Tid sedan föregående iteration</td>
+<td></td>
+<td>129</td></tr>
+<tr><td></td>
+<td></td>
+<td>Total tid i projektet</td>
+<td></td>
+<td>156</td></tr>
+</tbody>
+</table>
