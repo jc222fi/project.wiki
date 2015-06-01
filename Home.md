@@ -8,6 +8,9 @@
 * [Iteration 3](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#iteration-3)
 * [Iteration 4](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#iteration-4)
 * [Iteration 5](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#iteration-5)
+* [Iteration 6](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#iteration-6)
+* [Iteration 7](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#iteration-7)
+* [Iteration 8](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#iteration-8)
 
 ## Tidsrapporter
 * [Tidsrapport Iteration -1](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#tidsrapport-iteration--1)  
@@ -17,6 +20,9 @@
 * [Tidsrapport iteration 3](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#tidsrapport-iteration-3)
 * [Tidsrapport iteration 4](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#tidsrapport-iteration-4)
 * [Tidsrapport iteration 5](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#tidsrapport-iteration-5)
+* [Tidsrapport iteration 6](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#tidsrapport-iteration-6)
+* [Tidsrapport iteration 7](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#tidsrapport-iteration-7)
+* [Tidsrapport iteration 8](https://github.com/1dv430/jc222fi-project/wiki/Iterationsplaner#tidsrapport-iteration-8)
 
 ## Testning
 ## Applikationen
