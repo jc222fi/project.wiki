@@ -418,6 +418,11 @@ Iteration 2 ägnades till stor del åt att implementera fler krav som ökar spel
 <td>3</td>
 <td>2</td></tr>
 <tr><td></td>
+<td>Gästföreläsning Entreprenörskap</td>
+<td>Färdig</td>
+<td>2</td>
+<td>2</td></tr>
+<tr><td></td>
 <td>Testning av hittills implementerade krav</td>
 <td>Färdig</td>
 <td>5</td>
@@ -451,7 +456,7 @@ Iteration 2 ägnades till stor del åt att implementera fler krav som ökar spel
 <td></td>
 <td>Summa</td>
 <td>19</td>
-<td>15</td></tr>
+<td>17</td></tr>
 <tr><td></td>
 <td></td>
 <td>Tid sedan föregående iteration</td>
@@ -461,7 +466,7 @@ Iteration 2 ägnades till stor del åt att implementera fler krav som ökar spel
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>66</td></tr>
+<td>68</td></tr>
 </tbody>
 </table>
 
@@ -539,12 +544,12 @@ Iteration 2 ägnades till stor del åt att implementera fler krav som ökar spel
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>66</td></tr>
+<td>68</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>66</td></tr>
+<td>68</td></tr>
 </tbody>
 </table>
 
@@ -626,12 +631,12 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>66</td></tr>
+<td>68</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>81.5</td></tr>
+<td>83.5</td></tr>
 </tbody>
 </table>
 
@@ -709,12 +714,12 @@ Iteration 3 har till största delen ägnats åt att implementera mina sista hög
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>81.5</td></tr>
+<td>83.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>81.5</td></tr>
+<td>83.5</td></tr>
 </tbody>
 </table>
 
@@ -796,12 +801,12 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>81.5</td></tr>
+<td>83.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>97.5</td></tr>
+<td>99.5</td></tr>
 </tbody>
 </table>
 
@@ -889,12 +894,12 @@ Har fortfarande stora problem med begränsning av vinklar, det är inget jättes
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>97.5</td></tr>
+<td>99.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>97.5</td></tr>
+<td>99.5</td></tr>
 </tbody>
 </table>
 
@@ -991,12 +996,12 @@ Arbetet flöt på bra i början av veckan, men jag blev dessvärre magsjuk under
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>97.5</td></tr>
+<td>99.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>112</td></tr>
+<td>114</td></tr>
 </tbody>
 </table>
 ### Mål
@@ -1063,12 +1068,12 @@ Arbetet flöt på bra i början av veckan, men jag blev dessvärre magsjuk under
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>112</td></tr>
+<td>114</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>112</td></tr>
+<td>114</td></tr>
 </tbody>
 </table>
 
@@ -1139,12 +1144,12 @@ Under förra iterationen koncentrerade jag mig mer på det grafiska för att hö
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>112</td></tr>
+<td>114</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>133.5</td></tr>
+<td>135.5</td></tr>
 </tbody>
 </table>
 ###Mål
@@ -1216,12 +1221,12 @@ Under förra iterationen koncentrerade jag mig mer på det grafiska för att hö
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>133.5</td></tr>
+<td>135.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>133.5</td></tr>
+<td>135.5</td></tr>
 </tbody>
 </table>
 
@@ -1307,12 +1312,12 @@ Denna iteration har till största delen ägnats åt att "knyta ihop säcken", ja
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>133.5</td></tr>
+<td>135.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>161.5</td></tr>
+<td>163.5</td></tr>
 </tbody>
 </table>
 ### Mål
@@ -1364,12 +1369,12 @@ Denna iteration har till största delen ägnats åt att "knyta ihop säcken", ja
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>161.5</td></tr>
+<td>163.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>161.5</td></tr>
+<td>163.5</td></tr>
 </tbody>
 </table>
 ### Tidsrapport iteration 8
@@ -1421,11 +1426,11 @@ Denna iteration har till största delen ägnats åt att "knyta ihop säcken", ja
 <td></td>
 <td>Tid sedan föregående iteration</td>
 <td></td>
-<td>156</td></tr>
+<td>163.5</td></tr>
 <tr><td></td>
 <td></td>
 <td>Total tid i projektet</td>
 <td></td>
-<td>156</td></tr>
+<td>163.5</td></tr>
 </tbody>
 </table>
