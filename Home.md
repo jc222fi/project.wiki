@@ -28,5 +28,5 @@
 * [Länk till testrapport](https://github.com/1dv430/jc222fi-project/blob/master/Documents/Testrapport3.xls)
 
 ## Applikationen
-* [Körbar applikation](http://familjenlarsson.net/Johanna/Build/goosechase_v01.html)
+* [Körbar applikation](http://familjenlarsson.net/Johanna/Build/goosechase_v01.html) (fungerar inte i Chrome, men Firefox funkar fint)
 * [Källkod](https://github.com/1dv430/jc222fi-project/tree/master/Assets/Scripts)
